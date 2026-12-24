@@ -13,11 +13,12 @@
 示例：https://raw.githubusercontent.com/zzw3675/music-library/main/文件名.mp3
 
 
-## 曲目（68 首）
+## 曲目（82 首）
 
 | 歌名 | 时长 | 格式 | 下载 |
 |---|---|---|---|
 | xiangpi-b | 2:06 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/xiangpi-b.mp3) |
+| 三二一转身 | 3:27 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%89%E4%BA%8C%E4%B8%80%E8%BD%AC%E8%BA%AB.m4a) |
 | 不准看别人 | 0:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%B8%8D%E5%87%86%E7%9C%8B%E5%88%AB%E4%BA%BA.m4a) |
 | 为什么呢（伴奏） | 1:35 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%91%A2%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 乘风去远方（伴奏） | 1:12 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B9%98%E9%A3%8E%E5%8E%BB%E8%BF%9C%E6%96%B9%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
@@ -34,6 +35,8 @@
 | 半盏夜 | 1:32 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%8A%E7%9B%8F%E5%A4%9C.m4a) |
 | 半罐粥的约定 | 3:37 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%8A%E7%BD%90%E7%B2%A5%E7%9A%84%E7%BA%A6%E5%AE%9A.m4a) |
 | 卡点摇起来 | 1:31 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%A1%E7%82%B9%E6%91%87%E8%B5%B7%E6%9D%A5.m4a) |
+| 发丝晃动的夜晚 | 3:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8F%91%E4%B8%9D%E6%99%83%E5%8A%A8%E7%9A%84%E5%A4%9C%E6%99%9A.m4a) |
+| 发丝轻甩时 | 1:38 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8F%91%E4%B8%9D%E8%BD%BB%E7%94%A9%E6%97%B6.m4a) |
 | 和你晒太阳 | 2:50 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%92%8C%E4%BD%A0%E6%99%92%E5%A4%AA%E9%98%B3.m4a) |
 | 哔哔出局 | 1:45 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%93%94%E5%93%94%E5%87%BA%E5%B1%80.mp3) |
 | 夜曲共舞 | 2:10 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%A4%9C%E6%9B%B2%E5%85%B1%E8%88%9E.m4a) |
@@ -49,6 +52,7 @@
 | 岸柳待归人 | 3:26 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%B2%B8%E6%9F%B3%E5%BE%85%E5%BD%92%E4%BA%BA.m4a) |
 | 布拉布拉去海边（伴奏） | 2:14 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%B8%83%E6%8B%89%E5%B8%83%E6%8B%89%E5%8E%BB%E6%B5%B7%E8%BE%B9%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 影子挨影子 | 2:54 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%BD%B1%E5%AD%90%E6%8C%A8%E5%BD%B1%E5%AD%90.m4a) |
+| 心跳合拍 | 1:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%83%E8%B7%B3%E5%90%88%E6%8B%8D.m4a) |
 | 恍然大悟（伴奏） | 1:43 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%81%8D%E7%84%B6%E5%A4%A7%E6%82%9F%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 打BOSS | 1:05 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%89%93BOSS.mp3) |
 | 折柳别 | 3:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%8A%98%E6%9F%B3%E5%88%AB.m4a) |
@@ -60,6 +64,8 @@
 | 柳青两鬓斑 | 3:18 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%9F%B3%E9%9D%92%E4%B8%A4%E9%AC%93%E6%96%91.m4a) |
 | 欠账的少年与花 | 3:22 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%AC%A0%E8%B4%A6%E7%9A%84%E5%B0%91%E5%B9%B4%E4%B8%8E%E8%8A%B1.m4a) |
 | 步步向你沦陷 | 1:49 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E6%AD%A5%E6%AD%A5%E5%90%91%E4%BD%A0%E6%B2%A6%E9%99%B7.m4a) |
+| 比心 | 1:07 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%AF%94%E5%BF%83.m4a) |
+| 比心卡点 | 2:13 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%AF%94%E5%BF%83%E5%8D%A1%E7%82%B9.m4a) |
 | 汪汪巡逻队（伴奏） | 1:16 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%B1%AA%E6%B1%AA%E5%B7%A1%E9%80%BB%E9%98%9F%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 汪汪汪嗷呜 | 1:41 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%B1%AA%E6%B1%AA%E6%B1%AA%E5%97%B7%E5%91%9C.mp3) |
 | 汽水泡泡（伴奏） | 2:15 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%B1%BD%E6%B0%B4%E6%B3%A1%E6%B3%A1%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
@@ -76,13 +82,21 @@
 | 知识涌入（伴奏） | 1:37 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%9F%A5%E8%AF%86%E6%B6%8C%E5%85%A5%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 红唇惑 | 1:47 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%BA%A2%E5%94%87%E6%83%91.m4a) |
 | 红裙摆 | 0:53 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%BA%A2%E8%A3%99%E6%91%86.m4a) |
+| 红裙摇 | 1:08 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%BA%A2%E8%A3%99%E6%91%87.m4a) |
 | 红裙转 | 1:39 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%BA%A2%E8%A3%99%E8%BD%AC.m4a) |
+| 耀 | 1:04 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%80%80.m4a) |
+| 舞台夜亮如昼 | 1:24 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%88%9E%E5%8F%B0%E5%A4%9C%E4%BA%AE%E5%A6%82%E6%98%BC.m4a) |
 | 蝉鸣毕业季 | 2:47 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%9D%89%E9%B8%A3%E6%AF%95%E4%B8%9A%E5%AD%A3.m4a) |
 | 裙角旋 | 1:40 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E8%A3%99%E8%A7%92%E6%97%8B.m4a) |
+| 裙边拂过晚风 | 3:40 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%A3%99%E8%BE%B9%E6%8B%82%E8%BF%87%E6%99%9A%E9%A3%8E.m4a) |
 | 讲完故事就睡觉（伴奏） | 1:46 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%AE%B2%E5%AE%8C%E6%95%85%E4%BA%8B%E5%B0%B1%E7%9D%A1%E8%A7%89%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 课桌边的小秘密 | 2:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%AF%BE%E6%A1%8C%E8%BE%B9%E7%9A%84%E5%B0%8F%E7%A7%98%E5%AF%86.m4a) |
+| 踩着节拍登场 | 3:13 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%B8%A9%E7%9D%80%E8%8A%82%E6%8B%8D%E7%99%BB%E5%9C%BA.m4a) |
+| 踩节拍 | 1:52 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%B8%A9%E8%8A%82%E6%8B%8D.m4a) |
+| 重拍燃夜 | 1:48 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%87%8D%E6%8B%8D%E7%87%83%E5%A4%9C.m4a) |
 | 锁 | 2:43 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81.m4a) |
 | 锁在背包里 | 3:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81%E5%9C%A8%E8%83%8C%E5%8C%85%E9%87%8C.m4a) |
+| 锁定全场 | 1:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81%E5%AE%9A%E5%85%A8%E5%9C%BA.m4a) |
 | 锁门之后（伴奏） | 1:24 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81%E9%97%A8%E4%B9%8B%E5%90%8E%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 锣鼓追追追（伴奏） | 1:11 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%A3%E9%BC%93%E8%BF%BD%E8%BF%BD%E8%BF%BD%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 
