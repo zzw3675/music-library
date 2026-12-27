@@ -13,11 +13,12 @@
 示例：https://raw.githubusercontent.com/zzw3675/music-library/main/文件名.mp3
 
 
-## 曲目（82 首）
+## 曲目（90 首）
 
 | 歌名 | 时长 | 格式 | 下载 |
 |---|---|---|---|
 | xiangpi-b | 2:06 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/xiangpi-b.mp3) |
+| 万时思念 | 1:51 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%87%E6%97%B6%E6%80%9D%E5%BF%B5.m4a) |
 | 三二一转身 | 3:27 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%89%E4%BA%8C%E4%B8%80%E8%BD%AC%E8%BA%AB.m4a) |
 | 不准看别人 | 0:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%B8%8D%E5%87%86%E7%9C%8B%E5%88%AB%E4%BA%BA.m4a) |
 | 为什么呢（伴奏） | 1:35 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%91%A2%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
@@ -28,6 +29,7 @@
 | 伞偏半肩 | 3:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BC%9E%E5%81%8F%E5%8D%8A%E8%82%A9.m4a) |
 | 偷偷摸摸 | 1:19 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%81%B7%E5%81%B7%E6%91%B8%E6%91%B8.mp3) |
 | 冬雪落围巾 | 2:53 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%86%AC%E9%9B%AA%E8%90%BD%E5%9B%B4%E5%B7%BE.m4a) |
+| 删去六千张相片 | 1:57 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%88%A0%E5%8E%BB%E5%85%AD%E5%8D%83%E5%BC%A0%E7%9B%B8%E7%89%87.m4a) |
 | 别躲发梢香 | 1:47 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%88%AB%E8%BA%B2%E5%8F%91%E6%A2%A2%E9%A6%99.m4a) |
 | 别转身留我 | 1:35 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%88%AB%E8%BD%AC%E8%BA%AB%E7%95%99%E6%88%91.m4a) |
 | 功夫小顽童 | 2:26 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8A%9F%E5%A4%AB%E5%B0%8F%E9%A1%BD%E7%AB%A5.m4a) |
@@ -53,9 +55,11 @@
 | 布拉布拉去海边（伴奏） | 2:14 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%B8%83%E6%8B%89%E5%B8%83%E6%8B%89%E5%8E%BB%E6%B5%B7%E8%BE%B9%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 影子挨影子 | 2:54 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%BD%B1%E5%AD%90%E6%8C%A8%E5%BD%B1%E5%AD%90.m4a) |
 | 心跳合拍 | 1:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%83%E8%B7%B3%E5%90%88%E6%8B%8D.m4a) |
+| 念 | 2:07 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%B5.m4a) |
 | 恍然大悟（伴奏） | 1:43 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%81%8D%E7%84%B6%E5%A4%A7%E6%82%9F%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 打BOSS | 1:05 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%89%93BOSS.mp3) |
 | 折柳别 | 3:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%8A%98%E6%9F%B3%E5%88%AB.m4a) |
+| 旧唱片循环 | 1:54 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%97%A7%E5%94%B1%E7%89%87%E5%BE%AA%E7%8E%AF.m4a) |
 | 旧糖 | 2:48 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%97%A7%E7%B3%96.m4a) |
 | 晚风不等人 | 3:17 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E6%99%9A%E9%A3%8E%E4%B8%8D%E7%AD%89%E4%BA%BA.mp3) |
 | 暖抱 | 2:47 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E6%9A%96%E6%8A%B1.m4a) |
@@ -77,6 +81,8 @@
 | 爸爸你就是我的动画片 | 3:10 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%88%B8%E7%88%B8%E4%BD%A0%E5%B0%B1%E6%98%AF%E6%88%91%E7%9A%84%E5%8A%A8%E7%94%BB%E7%89%87.mp3) |
 | 独舞为你看 | 1:28 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%8B%AC%E8%88%9E%E4%B8%BA%E4%BD%A0%E7%9C%8B.m4a) |
 | 甜舞无序曲 | 1:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%94%9C%E8%88%9E%E6%97%A0%E5%BA%8F%E6%9B%B2.m4a) |
+| 甜言变埋怨 | 1:42 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%94%9C%E8%A8%80%E5%8F%98%E5%9F%8B%E6%80%A8.m4a) |
+| 甜酷律动 | 2:23 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%94%9C%E9%85%B7%E5%BE%8B%E5%8A%A8.m4a) |
 | 眼下痣 | 2:09 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%9C%BC%E4%B8%8B%E7%97%A3.m4a) |
 | 眼下痣 | 1:57 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%9C%BC%E4%B8%8B%E7%97%A3%EF%BC%882%EF%BC%89.m4a) |
 | 知识涌入（伴奏） | 1:37 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%9F%A5%E8%AF%86%E6%B6%8C%E5%85%A5%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
@@ -84,6 +90,7 @@
 | 红裙摆 | 0:53 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%BA%A2%E8%A3%99%E6%91%86.m4a) |
 | 红裙摇 | 1:08 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%BA%A2%E8%A3%99%E6%91%87.m4a) |
 | 红裙转 | 1:39 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E7%BA%A2%E8%A3%99%E8%BD%AC.m4a) |
+| 约 | 1:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E7%BA%A6.m4a) |
 | 耀 | 1:04 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%80%80.m4a) |
 | 舞台夜亮如昼 | 1:24 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%88%9E%E5%8F%B0%E5%A4%9C%E4%BA%AE%E5%A6%82%E6%98%BC.m4a) |
 | 蝉鸣毕业季 | 2:47 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E8%9D%89%E9%B8%A3%E6%AF%95%E4%B8%9A%E5%AD%A3.m4a) |
@@ -99,6 +106,7 @@
 | 锁定全场 | 1:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81%E5%AE%9A%E5%85%A8%E5%9C%BA.m4a) |
 | 锁门之后（伴奏） | 1:24 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%81%E9%97%A8%E4%B9%8B%E5%90%8E%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 锣鼓追追追（伴奏） | 1:11 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%94%A3%E9%BC%93%E8%BF%BD%E8%BF%BD%E8%BF%BD%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
+| 闪 | 3:32 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E9%97%AA.m4a) |
 
 ## 薇拉 Vera 舞蹈候选 [vera]
 
