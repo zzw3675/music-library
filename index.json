@@ -1,0 +1,1019 @@
+{
+  "repo": "zzw3675/music-library",
+  "updated": "2026-12-29",
+  "total": 100,
+  "lyrics": 79,
+  "size_bytes": 383306703,
+  "formats": {
+    "mp3": 29,
+    "m4a": 71
+  },
+  "groups": {
+    "root_main": 56,
+    "root_instrumental": 18,
+    "root_pure": 1,
+    "xiaosi": 25
+  },
+  "tracks": [
+    {
+      "name": "xiangpi-b",
+      "duration": "2:06",
+      "format": "mp3",
+      "path": "xiaosi/xiangpi-b.mp3",
+      "lyrics": "xiaosi/xiangpi-b.lrc",
+      "size": 2016280,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "万时思念",
+      "duration": "1:51",
+      "format": "m4a",
+      "path": "万时思念.m4a",
+      "lyrics": "万时思念.lrc",
+      "size": 3573914,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "三二一转身",
+      "duration": "3:27",
+      "format": "m4a",
+      "path": "三二一转身.m4a",
+      "lyrics": "三二一转身.lrc",
+      "size": 6672654,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "不准看别人",
+      "duration": "0:41",
+      "format": "m4a",
+      "path": "xiaosi/不准看别人.m4a",
+      "lyrics": "xiaosi/不准看别人.lrc",
+      "size": 1322332,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "为什么呢（伴奏）",
+      "duration": "1:35",
+      "format": "mp3",
+      "path": "为什么呢（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1517654,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "乘风去远方（伴奏）",
+      "duration": "1:12",
+      "format": "mp3",
+      "path": "乘风去远方（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1144417,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "二零二七咚咚锵",
+      "duration": "2:32",
+      "format": "m4a",
+      "path": "二零二七咚咚锵.m4a",
+      "lyrics": "二零二七咚咚锵.lrc",
+      "size": 4896923,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "二零二七新年到",
+      "duration": "0:33",
+      "format": "m4a",
+      "path": "二零二七新年到.m4a",
+      "lyrics": "二零二七新年到.lrc",
+      "size": 1069833,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "五点二十的站台",
+      "duration": "3:39",
+      "format": "m4a",
+      "path": "五点二十的站台.m4a",
+      "lyrics": "五点二十的站台.lrc",
+      "size": 7032762,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "今夜别想躲",
+      "duration": "1:53",
+      "format": "m4a",
+      "path": "xiaosi/今夜别想躲.m4a",
+      "lyrics": "xiaosi/今夜别想躲.lrc",
+      "size": 3629195,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "今晚也讲个故事",
+      "duration": "3:27",
+      "format": "mp3",
+      "path": "今晚也讲个故事.mp3",
+      "lyrics": "今晚也讲个故事.lrc",
+      "size": 3316969,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "伞偏半肩",
+      "duration": "3:19",
+      "format": "m4a",
+      "path": "伞偏半肩.m4a",
+      "lyrics": "伞偏半肩.lrc",
+      "size": 6391008,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "偷偷摸摸",
+      "duration": "1:19",
+      "format": "mp3",
+      "path": "xiaosi/偷偷摸摸.mp3",
+      "lyrics": null,
+      "size": 1258102,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "冬雪落围巾",
+      "duration": "2:53",
+      "format": "m4a",
+      "path": "冬雪落围巾.m4a",
+      "lyrics": "冬雪落围巾.lrc",
+      "size": 5558092,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "删去六千张相片",
+      "duration": "1:57",
+      "format": "m4a",
+      "path": "删去六千张相片.m4a",
+      "lyrics": "删去六千张相片.lrc",
+      "size": 3753974,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "别躲发梢香",
+      "duration": "1:47",
+      "format": "m4a",
+      "path": "xiaosi/别躲发梢香.m4a",
+      "lyrics": "xiaosi/别躲发梢香.lrc",
+      "size": 3458135,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "别转身留我",
+      "duration": "1:35",
+      "format": "m4a",
+      "path": "xiaosi/别转身留我.m4a",
+      "lyrics": "xiaosi/别转身留我.lrc",
+      "size": 3059212,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "功夫小顽童",
+      "duration": "2:26",
+      "format": "m4a",
+      "path": "功夫小顽童.m4a",
+      "lyrics": "功夫小顽童.lrc",
+      "size": 4713923,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "勾指赴身边",
+      "duration": "1:51",
+      "format": "m4a",
+      "path": "xiaosi/勾指赴身边.m4a",
+      "lyrics": "xiaosi/勾指赴身边.lrc",
+      "size": 3561961,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "十岁",
+      "duration": "3:33",
+      "format": "m4a",
+      "path": "十岁.m4a",
+      "lyrics": "十岁.lrc",
+      "size": 6855678,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "十岁你好",
+      "duration": "3:25",
+      "format": "m4a",
+      "path": "十岁你好.m4a",
+      "lyrics": "十岁你好.lrc",
+      "size": 6605444,
+      "group": "root_main",
+      "duplicate_name": true
+    },
+    {
+      "name": "十岁你好",
+      "duration": "3:11",
+      "format": "m4a",
+      "path": "十岁你好（2）.m4a",
+      "lyrics": "十岁你好（2）.lrc",
+      "size": 6160193,
+      "group": "root_main",
+      "duplicate_name": true
+    },
+    {
+      "name": "十岁出发啦",
+      "duration": "2:56",
+      "format": "m4a",
+      "path": "十岁出发啦.m4a",
+      "lyrics": "十岁出发啦.lrc",
+      "size": 5678341,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "半盏夜",
+      "duration": "1:32",
+      "format": "m4a",
+      "path": "xiaosi/半盏夜.m4a",
+      "lyrics": "xiaosi/半盏夜.lrc",
+      "size": 2974050,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "半罐粥的约定",
+      "duration": "3:37",
+      "format": "m4a",
+      "path": "半罐粥的约定.m4a",
+      "lyrics": "半罐粥的约定.lrc",
+      "size": 6994663,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "卡点摇起来",
+      "duration": "1:31",
+      "format": "m4a",
+      "path": "xiaosi/卡点摇起来.m4a",
+      "lyrics": "xiaosi/卡点摇起来.lrc",
+      "size": 2944168,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "发丝晃动的夜晚",
+      "duration": "3:33",
+      "format": "m4a",
+      "path": "发丝晃动的夜晚.m4a",
+      "lyrics": "发丝晃动的夜晚.lrc",
+      "size": 6840026,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "发丝轻甩时",
+      "duration": "1:38",
+      "format": "m4a",
+      "path": "发丝轻甩时.m4a",
+      "lyrics": "发丝轻甩时.lrc",
+      "size": 3163055,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "和你晒太阳",
+      "duration": "2:50",
+      "format": "m4a",
+      "path": "和你晒太阳.m4a",
+      "lyrics": "和你晒太阳.lrc",
+      "size": 5463953,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "哔哔出局",
+      "duration": "1:45",
+      "format": "mp3",
+      "path": "哔哔出局.mp3",
+      "lyrics": "哔哔出局.lrc",
+      "size": 1676897,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "夜曲共舞",
+      "duration": "2:10",
+      "format": "m4a",
+      "path": "xiaosi/夜曲共舞.m4a",
+      "lyrics": "xiaosi/夜曲共舞.lrc",
+      "size": 4176027,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "夜色里的亲昵",
+      "duration": "3:03",
+      "format": "m4a",
+      "path": "xiaosi/夜色里的亲昵.m4a",
+      "lyrics": "xiaosi/夜色里的亲昵.lrc",
+      "size": 5876307,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "好冷好冷",
+      "duration": "1:06",
+      "format": "mp3",
+      "path": "好冷好冷.mp3",
+      "lyrics": "好冷好冷.lrc",
+      "size": 1057063,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "宫道雪落时",
+      "duration": "3:20",
+      "format": "m4a",
+      "path": "宫道雪落时.m4a",
+      "lyrics": "宫道雪落时.lrc",
+      "size": 6428360,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "寒衣寄玉门关",
+      "duration": "3:17",
+      "format": "m4a",
+      "path": "寒衣寄玉门关.m4a",
+      "lyrics": "寒衣寄玉门关.lrc",
+      "size": 6349957,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "小屁股蹦蹦跳（伴奏）",
+      "duration": "1:59",
+      "format": "mp3",
+      "path": "小屁股蹦蹦跳（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1907610,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "小怪兽进行曲（伴奏）",
+      "duration": "2:46",
+      "format": "mp3",
+      "path": "小怪兽进行曲（伴奏）.mp3",
+      "lyrics": null,
+      "size": 2662862,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "小脑洞（伴奏）",
+      "duration": "1:58",
+      "format": "mp3",
+      "path": "小脑洞（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1886294,
+      "group": "root_instrumental",
+      "duplicate_name": true
+    },
+    {
+      "name": "小脑洞（伴奏）",
+      "duration": "1:58",
+      "format": "mp3",
+      "path": "小脑洞（伴奏）（2）.mp3",
+      "lyrics": null,
+      "size": 1886294,
+      "group": "root_instrumental",
+      "duplicate_name": true
+    },
+    {
+      "name": "尴尬闯祸",
+      "duration": "1:17",
+      "format": "mp3",
+      "path": "尴尬闯祸.mp3",
+      "lyrics": null,
+      "size": 1232606,
+      "group": "root_pure",
+      "duplicate_name": false
+    },
+    {
+      "name": "岸柳待归人",
+      "duration": "3:26",
+      "format": "m4a",
+      "path": "岸柳待归人.m4a",
+      "lyrics": "岸柳待归人.lrc",
+      "size": 6644278,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "布拉布拉去海边（伴奏）",
+      "duration": "2:14",
+      "format": "mp3",
+      "path": "布拉布拉去海边（伴奏）.mp3",
+      "lyrics": null,
+      "size": 2139996,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "影子挨影子",
+      "duration": "2:54",
+      "format": "m4a",
+      "path": "xiaosi/影子挨影子.m4a",
+      "lyrics": "xiaosi/影子挨影子.lrc",
+      "size": 5614843,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "心跳合拍",
+      "duration": "1:41",
+      "format": "m4a",
+      "path": "心跳合拍.m4a",
+      "lyrics": "心跳合拍.lrc",
+      "size": 3258688,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "念",
+      "duration": "2:07",
+      "format": "m4a",
+      "path": "念.m4a",
+      "lyrics": "念.lrc",
+      "size": 4087153,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "恍然大悟（伴奏）",
+      "duration": "1:43",
+      "format": "mp3",
+      "path": "恍然大悟（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1642624,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "我们一同长大",
+      "duration": "3:22",
+      "format": "m4a",
+      "path": "我们一同长大.m4a",
+      "lyrics": "我们一同长大.lrc",
+      "size": 6491123,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "打BOSS",
+      "duration": "1:05",
+      "format": "mp3",
+      "path": "打BOSS.mp3",
+      "lyrics": "打BOSS.lrc",
+      "size": 1037419,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "折柳别",
+      "duration": "3:19",
+      "format": "m4a",
+      "path": "折柳别.m4a",
+      "lyrics": "折柳别.lrc",
+      "size": 6389550,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "旧唱片循环",
+      "duration": "1:54",
+      "format": "m4a",
+      "path": "旧唱片循环.m4a",
+      "lyrics": "旧唱片循环.lrc",
+      "size": 3654594,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "旧糖",
+      "duration": "2:48",
+      "format": "m4a",
+      "path": "旧糖.m4a",
+      "lyrics": "旧糖.lrc",
+      "size": 5395961,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "时间量尺下的我",
+      "duration": "3:44",
+      "format": "m4a",
+      "path": "时间量尺下的我.m4a",
+      "lyrics": "时间量尺下的我.lrc",
+      "size": 7203051,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "晚风不等人",
+      "duration": "3:17",
+      "format": "mp3",
+      "path": "xiaosi/晚风不等人.mp3",
+      "lyrics": "xiaosi/晚风不等人.lrc",
+      "size": 3148949,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "暖抱",
+      "duration": "2:47",
+      "format": "m4a",
+      "path": "xiaosi/暖抱.m4a",
+      "lyrics": "xiaosi/暖抱.lrc",
+      "size": 5372815,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "月亮摇篮（伴奏）",
+      "duration": "2:36",
+      "format": "mp3",
+      "path": "月亮摇篮（伴奏）.mp3",
+      "lyrics": null,
+      "size": 2499858,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "朵朵的蟠桃宴（伴奏）",
+      "duration": "1:50",
+      "format": "mp3",
+      "path": "朵朵的蟠桃宴（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1757145,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "柳青两鬓斑",
+      "duration": "3:18",
+      "format": "m4a",
+      "path": "柳青两鬓斑.m4a",
+      "lyrics": "柳青两鬓斑.lrc",
+      "size": 6368597,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "欠账的少年与花",
+      "duration": "3:22",
+      "format": "m4a",
+      "path": "欠账的少年与花.m4a",
+      "lyrics": "欠账的少年与花.lrc",
+      "size": 6512776,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "步步向你沦陷",
+      "duration": "1:49",
+      "format": "m4a",
+      "path": "xiaosi/步步向你沦陷.m4a",
+      "lyrics": "xiaosi/步步向你沦陷.lrc",
+      "size": 3497728,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "比心",
+      "duration": "1:07",
+      "format": "m4a",
+      "path": "比心.m4a",
+      "lyrics": "比心.lrc",
+      "size": 2147825,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "比心卡点",
+      "duration": "2:13",
+      "format": "m4a",
+      "path": "比心卡点.m4a",
+      "lyrics": "比心卡点.lrc",
+      "size": 4273917,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "汪汪巡逻队（伴奏）",
+      "duration": "1:16",
+      "format": "mp3",
+      "path": "汪汪巡逻队（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1220067,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "汪汪汪嗷呜",
+      "duration": "1:41",
+      "format": "mp3",
+      "path": "汪汪汪嗷呜.mp3",
+      "lyrics": "汪汪汪嗷呜.lrc",
+      "size": 1615039,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "汽水泡泡（伴奏）",
+      "duration": "2:15",
+      "format": "mp3",
+      "path": "汽水泡泡（伴奏）.mp3",
+      "lyrics": null,
+      "size": 2157550,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "洗脑电子",
+      "duration": "1:19",
+      "format": "mp3",
+      "path": "xiaosi/洗脑电子.mp3",
+      "lyrics": null,
+      "size": 1256430,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "海边蹦蹦跳（伴奏）",
+      "duration": "2:34",
+      "format": "mp3",
+      "path": "海边蹦蹦跳（伴奏）.mp3",
+      "lyrics": null,
+      "size": 2469765,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "潮声烈",
+      "duration": "3:29",
+      "format": "m4a",
+      "path": "潮声烈.m4a",
+      "lyrics": "潮声烈.lrc",
+      "size": 6724199,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "灵光一闪（伴奏）",
+      "duration": "1:33",
+      "format": "mp3",
+      "path": "灵光一闪（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1480456,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "热浪裹住晚风",
+      "duration": "1:35",
+      "format": "m4a",
+      "path": "xiaosi/热浪裹住晚风.m4a",
+      "lyrics": "xiaosi/热浪裹住晚风.lrc",
+      "size": 3047260,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "爸爸你就是我的动画片",
+      "duration": "3:10",
+      "format": "mp3",
+      "path": "爸爸你就是我的动画片.mp3",
+      "lyrics": "爸爸你就是我的动画片.lrc",
+      "size": 3047803,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "独舞为你看",
+      "duration": "1:28",
+      "format": "m4a",
+      "path": "xiaosi/独舞为你看.m4a",
+      "lyrics": "xiaosi/独舞为你看.lrc",
+      "size": 2838836,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "甜舞无序曲",
+      "duration": "1:19",
+      "format": "m4a",
+      "path": "xiaosi/甜舞无序曲.m4a",
+      "lyrics": "xiaosi/甜舞无序曲.lrc",
+      "size": 2532550,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "甜言变埋怨",
+      "duration": "1:42",
+      "format": "m4a",
+      "path": "甜言变埋怨.m4a",
+      "lyrics": "甜言变埋怨.lrc",
+      "size": 3269134,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "甜酷律动",
+      "duration": "2:23",
+      "format": "m4a",
+      "path": "甜酷律动.m4a",
+      "lyrics": "甜酷律动.lrc",
+      "size": 4604855,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "眼下痣",
+      "duration": "2:09",
+      "format": "m4a",
+      "path": "xiaosi/眼下痣.m4a",
+      "lyrics": "xiaosi/眼下痣.lrc",
+      "size": 4164845,
+      "group": "xiaosi",
+      "duplicate_name": true
+    },
+    {
+      "name": "眼下痣",
+      "duration": "1:57",
+      "format": "m4a",
+      "path": "xiaosi/眼下痣（2）.m4a",
+      "lyrics": "xiaosi/眼下痣（2）.lrc",
+      "size": 3756191,
+      "group": "xiaosi",
+      "duplicate_name": true
+    },
+    {
+      "name": "知识涌入（伴奏）",
+      "duration": "1:37",
+      "format": "mp3",
+      "path": "知识涌入（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1557360,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "红唇惑",
+      "duration": "1:47",
+      "format": "m4a",
+      "path": "xiaosi/红唇惑.m4a",
+      "lyrics": "xiaosi/红唇惑.lrc",
+      "size": 3433471,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "红裙摆",
+      "duration": "0:53",
+      "format": "m4a",
+      "path": "xiaosi/红裙摆.m4a",
+      "lyrics": "xiaosi/红裙摆.lrc",
+      "size": 1701827,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "红裙摇",
+      "duration": "1:08",
+      "format": "m4a",
+      "path": "红裙摇.m4a",
+      "lyrics": "红裙摇.lrc",
+      "size": 2197877,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "红裙转",
+      "duration": "1:39",
+      "format": "m4a",
+      "path": "xiaosi/红裙转.m4a",
+      "lyrics": "xiaosi/红裙转.lrc",
+      "size": 3189201,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "约",
+      "duration": "1:33",
+      "format": "m4a",
+      "path": "约.m4a",
+      "lyrics": "约.lrc",
+      "size": 2984496,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "耀",
+      "duration": "1:04",
+      "format": "m4a",
+      "path": "耀.m4a",
+      "lyrics": "耀.lrc",
+      "size": 2072358,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "臂弯到书包的路",
+      "duration": "3:30",
+      "format": "m4a",
+      "path": "臂弯到书包的路.m4a",
+      "lyrics": "臂弯到书包的路.lrc",
+      "size": 6752575,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "舞台夜亮如昼",
+      "duration": "1:24",
+      "format": "m4a",
+      "path": "舞台夜亮如昼.m4a",
+      "lyrics": "舞台夜亮如昼.lrc",
+      "size": 2702863,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "蝉鸣毕业季",
+      "duration": "2:47",
+      "format": "m4a",
+      "path": "蝉鸣毕业季.m4a",
+      "lyrics": "蝉鸣毕业季.lrc",
+      "size": 5362368,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "裙角旋",
+      "duration": "1:40",
+      "format": "m4a",
+      "path": "xiaosi/裙角旋.m4a",
+      "lyrics": "xiaosi/裙角旋.lrc",
+      "size": 3226553,
+      "group": "xiaosi",
+      "duplicate_name": false
+    },
+    {
+      "name": "裙边拂过晚风",
+      "duration": "3:40",
+      "format": "m4a",
+      "path": "裙边拂过晚风.m4a",
+      "lyrics": "裙边拂过晚风.lrc",
+      "size": 7080573,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "襁褓到书包的十年",
+      "duration": "3:32",
+      "format": "m4a",
+      "path": "襁褓到书包的十年.m4a",
+      "lyrics": "襁褓到书包的十年.lrc",
+      "size": 6824315,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "讲完故事就睡觉（伴奏）",
+      "duration": "1:46",
+      "format": "mp3",
+      "path": "讲完故事就睡觉（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1688600,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "课桌边的小秘密",
+      "duration": "2:41",
+      "format": "m4a",
+      "path": "课桌边的小秘密.m4a",
+      "lyrics": "课桌边的小秘密.lrc",
+      "size": 5195016,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "踩着节拍登场",
+      "duration": "3:13",
+      "format": "m4a",
+      "path": "踩着节拍登场.m4a",
+      "lyrics": "踩着节拍登场.lrc",
+      "size": 6211727,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "踩节拍",
+      "duration": "1:52",
+      "format": "m4a",
+      "path": "踩节拍.m4a",
+      "lyrics": "踩节拍.lrc",
+      "size": 3600831,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "重拍燃夜",
+      "duration": "1:48",
+      "format": "m4a",
+      "path": "重拍燃夜.m4a",
+      "lyrics": "重拍燃夜.lrc",
+      "size": 3476064,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "锁",
+      "duration": "2:43",
+      "format": "m4a",
+      "path": "锁.m4a",
+      "lyrics": "锁.lrc",
+      "size": 5260008,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "锁在背包里",
+      "duration": "3:33",
+      "format": "m4a",
+      "path": "锁在背包里.m4a",
+      "lyrics": "锁在背包里.lrc",
+      "size": 6856449,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "锁定全场",
+      "duration": "1:19",
+      "format": "m4a",
+      "path": "锁定全场.m4a",
+      "lyrics": "锁定全场.lrc",
+      "size": 2543009,
+      "group": "root_main",
+      "duplicate_name": false
+    },
+    {
+      "name": "锁门之后（伴奏）",
+      "duration": "1:24",
+      "format": "mp3",
+      "path": "锁门之后（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1343365,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "锣鼓追追追（伴奏）",
+      "duration": "1:11",
+      "format": "mp3",
+      "path": "锣鼓追追追（伴奏）.mp3",
+      "lyrics": null,
+      "size": 1139401,
+      "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "闪",
+      "duration": "3:32",
+      "format": "m4a",
+      "path": "闪.m4a",
+      "lyrics": "闪.lrc",
+      "size": 6815338,
+      "group": "root_main",
+      "duplicate_name": false
+    }
+  ]
+}
