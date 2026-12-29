@@ -13,7 +13,7 @@
 示例：https://raw.githubusercontent.com/zzw3675/music-library/main/文件名.mp3
 
 
-## 曲目（94 首）
+## 曲目（100 首）
 
 | 歌名 | 时长 | 格式 | 下载 |
 |---|---|---|---|
@@ -23,6 +23,8 @@
 | 不准看别人 | 0:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%B8%8D%E5%87%86%E7%9C%8B%E5%88%AB%E4%BA%BA.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%B8%8D%E5%87%86%E7%9C%8B%E5%88%AB%E4%BA%BA.lrc) |
 | 为什么呢（伴奏） | 1:35 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%91%A2%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
 | 乘风去远方（伴奏） | 1:12 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B9%98%E9%A3%8E%E5%8E%BB%E8%BF%9C%E6%96%B9%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
+| 二零二七咚咚锵 | 2:32 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E5%92%9A%E5%92%9A%E9%94%B5.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E5%92%9A%E5%92%9A%E9%94%B5.lrc) |
+| 二零二七新年到 | 0:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E6%96%B0%E5%B9%B4%E5%88%B0.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E6%96%B0%E5%B9%B4%E5%88%B0.lrc) |
 | 五点二十的站台 | 3:39 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%94%E7%82%B9%E4%BA%8C%E5%8D%81%E7%9A%84%E7%AB%99%E5%8F%B0.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%94%E7%82%B9%E4%BA%8C%E5%8D%81%E7%9A%84%E7%AB%99%E5%8F%B0.lrc) |
 | 今夜别想躲 | 1:53 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%BB%8A%E5%A4%9C%E5%88%AB%E6%83%B3%E8%BA%B2.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E4%BB%8A%E5%A4%9C%E5%88%AB%E6%83%B3%E8%BA%B2.lrc) |
 | 今晚也讲个故事 | 3:27 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BB%8A%E6%99%9A%E4%B9%9F%E8%AE%B2%E4%B8%AA%E6%95%85%E4%BA%8B.mp3) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BB%8A%E6%99%9A%E4%B9%9F%E8%AE%B2%E4%B8%AA%E6%95%85%E4%BA%8B.lrc) |
@@ -34,7 +36,10 @@
 | 别转身留我 | 1:35 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%88%AB%E8%BD%AC%E8%BA%AB%E7%95%99%E6%88%91.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%88%AB%E8%BD%AC%E8%BA%AB%E7%95%99%E6%88%91.lrc) |
 | 功夫小顽童 | 2:26 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8A%9F%E5%A4%AB%E5%B0%8F%E9%A1%BD%E7%AB%A5.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8A%9F%E5%A4%AB%E5%B0%8F%E9%A1%BD%E7%AB%A5.lrc) |
 | 勾指赴身边 | 1:51 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8B%BE%E6%8C%87%E8%B5%B4%E8%BA%AB%E8%BE%B9.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8B%BE%E6%8C%87%E8%B5%B4%E8%BA%AB%E8%BE%B9.lrc) |
+| 十岁 | 3:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81.lrc) |
 | 十岁你好 | 3:25 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E4%BD%A0%E5%A5%BD.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E4%BD%A0%E5%A5%BD.lrc) |
+| 十岁你好 | 3:11 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E4%BD%A0%E5%A5%BD%EF%BC%882%EF%BC%89.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E4%BD%A0%E5%A5%BD%EF%BC%882%EF%BC%89.lrc) |
+| 十岁出发啦 | 2:56 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E5%87%BA%E5%8F%91%E5%95%A6.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%81%E5%B2%81%E5%87%BA%E5%8F%91%E5%95%A6.lrc) |
 | 半盏夜 | 1:32 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%8A%E7%9B%8F%E5%A4%9C.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%8A%E7%9B%8F%E5%A4%9C.lrc) |
 | 半罐粥的约定 | 3:37 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%8A%E7%BD%90%E7%B2%A5%E7%9A%84%E7%BA%A6%E5%AE%9A.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%8D%8A%E7%BD%90%E7%B2%A5%E7%9A%84%E7%BA%A6%E5%AE%9A.lrc) |
 | 卡点摇起来 | 1:31 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%A1%E7%82%B9%E6%91%87%E8%B5%B7%E6%9D%A5.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/xiaosi/%E5%8D%A1%E7%82%B9%E6%91%87%E8%B5%B7%E6%9D%A5.lrc) |
@@ -58,6 +63,7 @@
 | 心跳合拍 | 1:41 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%83%E8%B7%B3%E5%90%88%E6%8B%8D.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%83%E8%B7%B3%E5%90%88%E6%8B%8D.lrc) |
 | 念 | 2:07 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%B5.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E5%BF%B5.lrc) |
 | 恍然大悟（伴奏） | 1:43 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%81%8D%E7%84%B6%E5%A4%A7%E6%82%9F%EF%BC%88%E4%BC%B4%E5%A5%8F%EF%BC%89.mp3) |
+| 我们一同长大 | 3:22 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%88%91%E4%BB%AC%E4%B8%80%E5%90%8C%E9%95%BF%E5%A4%A7.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%88%91%E4%BB%AC%E4%B8%80%E5%90%8C%E9%95%BF%E5%A4%A7.lrc) |
 | 打BOSS | 1:05 | mp3 | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%89%93BOSS.mp3) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%89%93BOSS.lrc) |
 | 折柳别 | 3:19 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%8A%98%E6%9F%B3%E5%88%AB.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%8A%98%E6%9F%B3%E5%88%AB.lrc) |
 | 旧唱片循环 | 1:54 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%97%A7%E5%94%B1%E7%89%87%E5%BE%AA%E7%8E%AF.m4a) · [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E6%97%A7%E5%94%B1%E7%89%87%E5%BE%AA%E7%8E%AF.lrc) |
