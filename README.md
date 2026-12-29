@@ -12,9 +12,6 @@
 
 示例：https://raw.githubusercontent.com/zzw3675/music-library/main/文件名.mp3
 
-
-## 曲目（100 首）
-
 ## 目录概览
 
 - 共 **100 首**音频，365.5 MB；**79 份**同名 `.lrc` 歌词（纯文本，无时间轴）
