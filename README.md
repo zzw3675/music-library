@@ -14,15 +14,15 @@
 
 ## 目录概览
 
-- 共 **100 首**音频，365.5 MB；**79 份**同名 `.lrc` 歌词（纯文本，无时间轴）
-- 格式：`m4a` 71 首 / `mp3` 29 首
-- 目录：根目录 75 首，`xiaosi/` 25 首；歌词与音频同目录、同名
+- 共 **101 首**音频，371.7 MB；**80 份**同名 `.lrc` 歌词（纯文本，无时间轴）
+- 格式：`m4a` 72 首 / `mp3` 29 首
+- 目录：根目录 76 首，`xiaosi/` 25 首；歌词与音频同目录、同名
 - 机器可读清单：[index.json](index.json)（歌名、时长、格式、大小、路径、歌词路径、分组）
 - 同名不同曲已标注「同名第 2 首」，以链接中的实际文件名为准
 
 ## 曲目
 
-### 一、主歌（根目录）（56 首）
+### 一、主歌（根目录）（57 首）
 
 > 有歌词的正式曲目
 
@@ -30,6 +30,7 @@
 |---|---|---|---|---|
 | 万时思念 | 1:51 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%87%E6%97%B6%E6%80%9D%E5%BF%B5.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%87%E6%97%B6%E6%80%9D%E5%BF%B5.lrc) |
 | 三二一转身 | 3:27 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%89%E4%BA%8C%E4%B8%80%E8%BD%AC%E8%BA%AB.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%B8%89%E4%BA%8C%E4%B8%80%E8%BD%AC%E8%BA%AB.lrc) |
+| 二十年老伙伴 | 3:21 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E5%8D%81%E5%B9%B4%E8%80%81%E4%BC%99%E4%BC%B4.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E5%8D%81%E5%B9%B4%E8%80%81%E4%BC%99%E4%BC%B4.lrc) |
 | 二零二七咚咚锵 | 2:32 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E5%92%9A%E5%92%9A%E9%94%B5.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E5%92%9A%E5%92%9A%E9%94%B5.lrc) |
 | 二零二七新年到 | 0:33 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E6%96%B0%E5%B9%B4%E5%88%B0.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%8C%E9%9B%B6%E4%BA%8C%E4%B8%83%E6%96%B0%E5%B9%B4%E5%88%B0.lrc) |
 | 五点二十的站台 | 3:39 | m4a | [下载](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%94%E7%82%B9%E4%BA%8C%E5%8D%81%E7%9A%84%E7%AB%99%E5%8F%B0.m4a) | [歌词](https://raw.githubusercontent.com/zzw3675/music-library/main/%E4%BA%94%E7%82%B9%E4%BA%8C%E5%8D%81%E7%9A%84%E7%AB%99%E5%8F%B0.lrc) |
