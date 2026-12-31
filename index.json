@@ -1,15 +1,15 @@
 {
   "repo": "zzw3675/music-library",
-  "updated": "2026-12-29",
-  "total": 100,
-  "lyrics": 79,
-  "size_bytes": 383306703,
+  "updated": "2026-12-31",
+  "total": 101,
+  "lyrics": 80,
+  "size_bytes": 389786621,
   "formats": {
     "mp3": 29,
-    "m4a": 71
+    "m4a": 72
   },
   "groups": {
-    "root_main": 56,
+    "root_main": 57,
     "root_instrumental": 18,
     "root_pure": 1,
     "xiaosi": 25
@@ -73,6 +73,16 @@
       "lyrics": null,
       "size": 1144417,
       "group": "root_instrumental",
+      "duplicate_name": false
+    },
+    {
+      "name": "二十年老伙伴",
+      "duration": "3:21",
+      "format": "m4a",
+      "path": "二十年老伙伴.m4a",
+      "lyrics": "二十年老伙伴.lrc",
+      "size": 6479918,
+      "group": "root_main",
       "duplicate_name": false
     },
     {
